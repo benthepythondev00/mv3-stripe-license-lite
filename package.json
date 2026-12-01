@@ -1,0 +1,26 @@
+{
+  "name": "mv3-stripe-license-lite",
+  "version": "1.0.0",
+  "description": "Lightweight MIT Manifest V3 install-key license client and Chrome Web Store API v2 status checker.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "chrome-extension",
+    "manifest-v3",
+    "stripe-licensing",
+    "chrome-web-store-api-v2",
+    "browser-extension"
+  ]
+}
