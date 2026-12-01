@@ -38,7 +38,7 @@ If you want the complete production setup without spending a week wiring webhook
 | Playwright unpacked Chrome Extension E2E test suite + Vitest contract tests | — | Included |
 | License | MIT | Commercial ($39 Solo / $119 Team up to 10 devs) |
 
-Get the full Starter Kit on Gumroad: **GUMROAD_PRODUCT_URL**
+Get the full Starter Kit on Gumroad: [https://benthepythondev.gumroad.com/l/hwrbbv](https://benthepythondev.gumroad.com/l/hwrbbv)
 
 ## License
 
